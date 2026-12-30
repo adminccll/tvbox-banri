@@ -1,0 +1,56 @@
+{
+  "spider": "https://img2.gelonghui.com/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png;md5;2e31d0d5a96f6af940d1e9f6d926b169",
+  "danmaku": "",
+  "wallpaper": "https://wallpaper-1tg.pages.dev/",
+  "logo": "",
+  "headers": [],
+  "proxy": [],
+  "hosts": [],
+  "warningText": "混合测试：3 个普通采集站 + 半日。若普通站能出来、半日不出现，说明客户端把 csp_ 站判为非法",
+  "sites": [
+    {
+      "key": "taopian",
+      "name": "🕹️淘片┃采集",
+      "type": 1,
+      "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "feisu",
+      "name": "🛰️飞速┃采集",
+      "type": 1,
+      "api": "https://www.feisuzyapi.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "火狐",
+      "name": "🦊火狐采集",
+      "type": 1,
+      "api": "https://hhzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "半日99",
+      "name": "半日 • APP",
+      "type": 3,
+      "api": "csp_App99",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0,
+      "ext": "{\"host\":\"http://103.217.190.91:19987/app/bn\",\"versionName\":\"3.5.8\",\"name\":\"半日闲\",\"package\":\"com.yf.lelian\",\"buildNumber\":\"2001\",\"buildSignature\":\"A40DA80A59D170CAA950CF15C18C454D47A39B26989D8B640ECD745BA71BF5DC\"}"
+    }
+  ],
+  "lives": [],
+  "parses": [],
+  "flags": [],
+  "rules": [],
+  "doh": [],
+  "exts": []
+}
