@@ -1,0 +1,45 @@
+{
+  "spider": "https://szyyds.cn/tv/x.jpg",
+  "danmaku": "",
+  "wallpaper": "",
+  "logo": "",
+  "headers": [],
+  "proxy": [],
+  "hosts": [],
+  "warningText": "换蜘蛛测试：spider 换成国内域名可直连的 jar，无 md5 校验",
+  "sites": [
+    {
+      "key": "taopian",
+      "name": "🕹️淘片┃采集",
+      "type": 1,
+      "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "feisu",
+      "name": "🛰️飞速┃采集",
+      "type": 1,
+      "api": "https://www.feisuzyapi.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "火狐",
+      "name": "🦊火狐采集",
+      "type": 1,
+      "api": "https://hhzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    }
+  ],
+  "lives": [],
+  "parses": [],
+  "flags": [],
+  "rules": [],
+  "doh": [],
+  "exts": []
+}
