@@ -1,0 +1,45 @@
+{
+  "spider": "",
+  "danmaku": "",
+  "wallpaper": "",
+  "logo": "",
+  "headers": [],
+  "proxy": [],
+  "hosts": [],
+  "warningText": "无蜘蛛测试：故意不指定 spider。若这份能正常打开，说明之前失败是 jar 下载或校验卡住",
+  "sites": [
+    {
+      "key": "taopian",
+      "name": "🕹️淘片┃采集",
+      "type": 1,
+      "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "feisu",
+      "name": "🛰️飞速┃采集",
+      "type": 1,
+      "api": "https://www.feisuzyapi.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "火狐",
+      "name": "🦊火狐采集",
+      "type": 1,
+      "api": "https://hhzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    }
+  ],
+  "lives": [],
+  "parses": [],
+  "flags": [],
+  "rules": [],
+  "doh": [],
+  "exts": []
+}
